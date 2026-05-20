@@ -1,16 +1,11 @@
 import Image from "next/image";
+import logo from "../public/caprus-logo-white-bg.jpg";
 
 export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center bg-white font-sans">
       <main className="flex flex-1 w-full max-w-3xl flex-col items-center gap-12 py-16 px-6">
-        <Image
-          src="/caprus-logo-white-bg.jpg"
-          alt="Caprus"
-          width={240}
-          height={219}
-          priority
-        />
+        <Image src={logo} alt="Caprus" width={240} priority />
         <a
           href="https://wolt.com/en/grc/athens/restaurant/caprus-1"
           target="_blank"
